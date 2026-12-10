@@ -1,28 +1,34 @@
 class Solution {
 public:
-    bool isPalindrome(string s) {
-        int l=0;
-        int r=s.length()-1;
 
-        while(l<r){
-            if(!isalnum(s[l])) {
-                l++;
-                continue;
-            }
-              if(!isalnum(s[r])) {
-                r--;
-                continue;
-            }
-
-            if(tolower(s[l])!=tolower(s[r])){
+ bool isAlphaNum(char ch){
+            if((ch>='0' && ch<='9') || (tolower(ch)>='a' && tolower(ch)<='z')){
+                return true;
+            }else {
                 return false;
             }
-
-            l++;
-            r--;
         }
-        return true;
-    
-    }
 
+
+
+    bool isPalindrome(string s) {
+         int st=0,end=s.length()-1;
+
+         while(st<end){
+            if(!isAlphaNum(s[st])){
+                 st++; 
+                 continue;
+            }
+            if(!isAlphaNum(s[end])) {
+            end--;
+             continue;
+            }
+            if(tolower(s[st])!=tolower(s[end])) return false;
+
+            st++;end--;
+         }
+
+         return true;
+
+    }
 };
