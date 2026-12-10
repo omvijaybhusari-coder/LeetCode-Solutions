@@ -1,13 +1,13 @@
 class Solution {
 public:
 
- bool isAlphaNum(char ch){
-            if((ch>='0' && ch<='9') || (tolower(ch)>='a' && tolower(ch)<='z')){
-                return true;
-            }else {
-                return false;
-            }
-        }
+//  bool isAlphaNum(char ch){
+//             if((ch>='0' && ch<='9') || (tolower(ch)>='a' && tolower(ch)<='z')){
+//                 return true;
+//             }else {
+//                 return false;
+//             }
+//         }
 
 
 
@@ -15,11 +15,11 @@ public:
          int st=0,end=s.length()-1;
 
          while(st<end){
-            if(!isAlphaNum(s[st])){
+            if(!isalnum(s[st])){
                  st++; 
                  continue;
             }
-            if(!isAlphaNum(s[end])) {
+            if(!isalnum(s[end])) {
             end--;
              continue;
             }
