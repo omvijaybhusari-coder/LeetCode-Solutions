@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/omvijaybhusari-coder/LeetCode-Solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/omvijaybhusari-coder/LeetCode-Solutions/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/omvijaybhusari-coder/LeetCode-Solutions/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [2965-find-missing-and-repeated-values](https://github.com/omvijaybhusari-coder/LeetCode-Solutions/tree/master/2965-find-missing-and-repeated-values) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/omvijaybhusari-coder/LeetCode-Solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/omvijaybhusari-coder/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Bit Manipulation
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/omvijaybhusari-coder/LeetCode-Solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2295-replace-elements-in-an-array](https://github.com/omvijaybhusari-coder/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/omvijaybhusari-coder/LeetCode-Solutions/tree/master/2778-sum-of-squares-of-special-elements) |
+| [2965-find-missing-and-repeated-values](https://github.com/omvijaybhusari-coder/LeetCode-Solutions/tree/master/2965-find-missing-and-repeated-values) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/omvijaybhusari-coder/LeetCode-Solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/omvijaybhusari-coder/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Binary Search
@@ -245,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1015-smallest-integer-divisible-by-k](https://github.com/omvijaybhusari-coder/LeetCode-Solutions/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/omvijaybhusari-coder/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2295-replace-elements-in-an-array](https://github.com/omvijaybhusari-coder/LeetCode-Solutions/tree/master/2295-replace-elements-in-an-array) |
+| [2965-find-missing-and-repeated-values](https://github.com/omvijaybhusari-coder/LeetCode-Solutions/tree/master/2965-find-missing-and-repeated-values) |
 ## Pigeonhole Principle
 |  |
 | ------- |
@@ -286,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/omvijaybhusari-coder/LeetCode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [1572-matrix-diagonal-sum](https://github.com/omvijaybhusari-coder/LeetCode-Solutions/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/omvijaybhusari-coder/LeetCode-Solutions/tree/master/1672-richest-customer-wealth) |
+| [2965-find-missing-and-repeated-values](https://github.com/omvijaybhusari-coder/LeetCode-Solutions/tree/master/2965-find-missing-and-repeated-values) |
 ## Counting
 |  |
 | ------- |
